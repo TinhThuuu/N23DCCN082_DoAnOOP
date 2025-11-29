@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project-private xmlns="http://www.netbeans.org/ns/project-private/1">
+    <editor-bookmarks xmlns="http://www.netbeans.org/ns/editor-bookmarks/2" lastBookmarkId="0"/>
+    <open-files xmlns="http://www.netbeans.org/ns/projectui-open-files/2">
+        <group>
+            <file>file:/C:/Users/hoang/Documents/learn-space/QuanLyDangKyMonHoc/src/mvc/view/HomeFrm.java</file>
+            <file>file:/C:/Users/hoang/Documents/learn-space/QuanLyDangKyMonHoc/src/mvc/run/App.java</file>
+            <file>file:/C:/Users/hoang/Documents/learn-space/QuanLyDangKyMonHoc/src/mvc/view/AddStudentDialog.java</file>
+            <file>file:/C:/Users/hoang/Documents/learn-space/QuanLyDangKyMonHoc/src/mvc/view/AddSubjectDialog.java</file>
+            <file>file:/C:/Users/hoang/Documents/learn-space/QuanLyDangKyMonHoc/src/mvc/view/AddRegisteringDialog.java</file>
+            <file>file:/C:/Users/hoang/Documents/learn-space/QuanLyDangKyMonHoc/src/mvc/controller/DataController.java</file>
+            <file>file:/C:/Users/hoang/Documents/learn-space/QuanLyDangKyMonHoc/src/mvc/controller/DataControllerImp.java</file>
+            <file>file:/C:/Users/hoang/Documents/learn-space/QuanLyDangKyMonHoc/src/mvc/model/Course.java</file>
+            <file>file:/C:/Users/hoang/Documents/learn-space/QuanLyDangKyMonHoc/src/mvc/model/Person.java</file>
+            <file>file:/C:/Users/hoang/Documents/learn-space/QuanLyDangKyMonHoc/src/mvc/model/Registering.java</file>
+            <file>file:/C:/Users/hoang/Documents/learn-space/QuanLyDangKyMonHoc/src/mvc/model/Student.java</file>
+            <file>file:/C:/Users/hoang/Documents/learn-space/QuanLyDangKyMonHoc/src/mvc/model/Subject.java</file>
+            <file>file:/C:/Users/hoang/Documents/learn-space/QuanLyDangKyMonHoc/src/mvc/view/EditStudentDialog.java</file>
+            <file>file:/C:/Users/hoang/Documents/learn-space/QuanLyDangKyMonHoc/src/mvc/view/EditSubjectDialog.java</file>
+            <file>file:/C:/Users/hoang/Documents/learn-space/QuanLyDangKyMonHoc/src/mvc/exception/InvalidDateOfBirthException.java</file>
+            <file>file:/C:/Users/hoang/Documents/learn-space/QuanLyDangKyMonHoc/src/mvc/exception/InvalidStudentIdException.java</file>
+            <file>file:/C:/Users/hoang/Documents/learn-space/QuanLyDangKyMonHoc/src/mvc/exception/InvalidPhoneNumberException.java</file>
+            <file>file:/C:/Users/hoang/Documents/learn-space/QuanLyDangKyMonHoc/src/mvc/exception/InvalidPersonIdException.java</file>
+            <file>file:/C:/Users/hoang/Documents/learn-space/QuanLyDangKyMonHoc/src/mvc/exception/InvalidNameException.java</file>
+            <file>file:/C:/Users/hoang/Documents/learn-space/QuanLyDangKyMonHoc/src/mvc/exception/InvalidEmailException.java</file>
+            <file>file:/C:/Users/hoang/Documents/learn-space/QuanLyDangKyMonHoc/src/mvc/controller/InforFilter.java</file>
+            <file>file:/C:/Users/hoang/Documents/learn-space/QuanLyDangKyMonHoc/src/mvc/controller/InforFilterImp.java</file>
+        </group>
+    </open-files>
+</project-private>
